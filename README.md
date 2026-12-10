@@ -36,7 +36,11 @@ The printed lists could result in a reliability issue. [PflegSolar](https://gith
 My approach was first user interviews. In my next step I will create a cheap prototype. In this approach I am understanding before building. For this stage, GitHub is the correct tool to record the process. The real learning happened when I linked terms seen in class with a real project, where implications are real and I experienced these problems first hand.
 
 ## Limitations: What I still don't know
-In this section I'd like to cover what I still need to learn, what I'd do differently, or what limitations I see.
+I can already explain what MQTT is and its uses, but actually writing the Listener code is something completely different. So, in order to get my hands on anything for my VHS project and actually start to build a cheap prototype I would have to most likely rely on the use of AI. So, to verify that it is really working is something I would need to address somehow.
+
+In this personal project, my biggest unknown is how VHS records its student enrollments today. What I can focus on a this stage is creating a mental model before really proposing a solution.
+
+This doesn't worry me because it gives me the next learning steps I should follow.
 
 ## Conclusion
 In this section I'd like to go back to the opening thesis, and link it to some findings
