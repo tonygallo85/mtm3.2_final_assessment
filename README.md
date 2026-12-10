@@ -6,7 +6,15 @@ Before taking this module, understanding Software Engineering Technologies seeme
 In this essay I will explain these takeaways by linking three different parts. First, the specific learnings from the class and where they fit in our group project DAS. Second, how I am already applying some of these learnings in real personal projects, which is where the real learning happens. And finally, how I am approaching my next professional steps.
 
 ## Learnings: where I learned it
-In this section I'd like to explain two or three concepts from the course and show where they we used them in our group project, especially in the section I was responsible for.
+While working on our group project DAS, a speculation software that predicts electricity prices for trading purposes, I learned that it is not necessary to understand a whole system all at once but rather focus on what the next task is, what it requires, what its purpose is, and how you can approach it.
+
+### MQTT
+My part focused on data collection that follows an MQTT protocol, which is made of three components: a publisher, a broker and a subscriber, referred to in our project as the "Listener". The Solar Equipment can connect to a broker and publish its readings through a channel, referred to as "topics". The broker then lets one or multiple subscribers subscribe to these channels and receive the messages. 
+
+In our project the Solar Equipment would publish their readings and we proposed JSON as the data format with fields such as power, reading date and time, and device ID. Our subscriber would then save this data and add fields such as date and time received. The learning in this process was that measuring data and receiving it are two different things which is why adding fields such as date and time received became important to provide accurate information.
+
+This raw data would then be used in the next component another teammate was in charge of. Fully understanding my part, what was needed of me and the type of data the next part of the process would need became my main focus. At this point, not knowing completely how the data would be used afterwards did not represent an impediment. 
+
 
 ## Applications: How I'm already applying it
 In this section I will try to link things learned in class to a personal project I started on the side.
