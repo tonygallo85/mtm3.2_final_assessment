@@ -17,11 +17,11 @@ This raw data would then be used in the next component another teammate was in c
 
 ### Reliability
 
-Any system should be designed to keep doing what is right, even when it is down. This is called Reliabilty. One way to measure it is through availability: what percentage of uptime a system has. This is measured in "nines" (99% = two nines, 99.9% = three nines, etc). Each nine reducing is downtime by about 10x (8.8 hours, 53 minutes per year, etc). To decide which reliability percentage a system will consist of depends on its failure cost, what it actually means for the system to be offline, what its implications are. 
+Any system should be designed to keep doing what is right, even when something fails. This is called Reliability. One way to measure it is through availability: what percentage of uptime a system has. This is measured in "nines" (99% = two nines, 99.9% = three nines, etc). Each nine reduces its downtime by about 10x (8.8 hours, 53 minutes per year, etc). To decide which availability target a system should have we will have to look at its failure cost. 
 
 For DAS, a missed trade did not mean money loss, but an inaccurate one did. So, whenever there was no access to data, nothing would be traded. This results in failing safely. 
 
-When learning about reliability my initial understanding was more related to medical emergencies resulting of any downtime in systems. When given the task to analyze another group's project, PlegSolar, I learned its relation to the actual business model and implications in actual costs. 
+When learning about reliability my initial understanding was more related to medical emergencies resulting from any downtime in systems. When given the task to analyze another group's project, PflegSolar, I learned its relation to the actual business model and implications in actual costs. 
 
 Keeping this in mind was essential to a personal side project Volkshochschule (VHS), which I will touch upon in the next section.
 
