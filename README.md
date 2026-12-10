@@ -28,7 +28,7 @@ Keeping this in mind was essential to a personal side project Volkshochschule (V
 ## Applications: How I'm already applying it
 
 I recently became interested in improving my German speaking level. I attended a Volkshochschule (VHS) in Berlin to get information about the prices, levels, schedule and registration process. I found myself caught up in a long, dated, confusing for non-German speakers and very manual process. This included printed lists with available courses which have a high risk of being outdated. So, I decided to work on a redesign project for a clearer, multilingual German course placement and registration process.
-
+git 
 I have already conducted a few user interviews, created a designated GitHub repo and thought of a hybrid process: a website for a remote approach and an in-person assistance with the use of iPads for those who don't have access to digital tools. 
 
 The printed lists could result in a reliability issue. [PflegSolar](https://github.com/eliquaicoe/PflegSolar-/tree/c4e0ef47fbabf48d700edbb4ec28183fd28c17ef) proposes a solution to a similar problem by showing the "last reading" or marking it as "old". So in my design, lists can also show course details with the date and time they were last updated. A cost of failure would be a waste of time for people or missing a course registration because of lack of available spaces, even paying for a course at a level that doesn't match their language skills. Going hybrid also considers what happens when digital solutions don't help some people. 
